@@ -1,0 +1,16 @@
+{
+    "users": {
+        "8473662465": {
+            "balance": 0,
+            "referrals": 1,
+            "telegram_task": true,
+            "whatsapp_task": true
+        },
+        "7060197826": {
+            "balance": 0,
+            "referrals": 0,
+            "telegram_task": false,
+            "whatsapp_task": false
+        }
+    }
+}
